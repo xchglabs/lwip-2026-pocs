@@ -1,0 +1,9 @@
+# build artifacts
+*.o
+*.obj
+01-smtp-auth-overflow/harness/victim
+01-smtp-auth-overflow/standalone/poc_smtp_auth_overflow
+
+# fetched upstream lwIP sources (per-vuln setup.sh restores these)
+01-smtp-auth-overflow/harness/lwip-2.2.1/
+01-smtp-auth-overflow/harness/lwip-2.2.1.zip
